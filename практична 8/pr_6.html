@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    button { padding: 10px; cursor: pointer; }
+    p { font-size: 20px; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+<p id="myText">Любий текст</p>
+<button id="colorBtn">Натисни</button>
+
+<script>
+    const getRandomColor = () => {
+        const letters = '0123456789ABCDEF';
+        let color = '#';
+        for (let i = 0; i < 6; i++) {
+            color += letters[Math.floor(Math.random() * 16)];
+        }
+        return color;
+    };
+
+    const btn = document.getElementById('colorBtn');
+    const textElement = document.getElementById('myText');
+
+    btn.addEventListener('click', () => {
+        document.body.style.backgroundColor = getRandomColor();
+        textElement.style.color = getRandomColor();
+    });
+</script>
+
+</body>
+</html>

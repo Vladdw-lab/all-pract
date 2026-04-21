@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Мої завдання</h1>
+        <form id="task-form">
+            <input type="text" id="task-name" placeholder="Назва завдання" required>
+            <select id="task-category">
+                <option value="Навчання">Навчання</option>
+                <option value="Особисте">Особисте</option>
+                <option value="Робота">Робота</option>
+            </select>
+            <button type="submit">Додати</button>
+        </form>
+        <ul id="task-list"></ul>
+    </div>
+    <script src="./pr.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      margin: 5px;
+      cursor: pointer;
+    }
+
+    #counter {
+      font-size: 40px;
+      margin: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<p id="counter">0</p>
+
+<button id="btnMinus">-</button>
+<button id="btnPlus">+</button>
+
+<script>
+    let count = 0;
+    const counterElement = document.getElementById('counter');
+    const btnMinus = document.getElementById('btnMinus');
+    const btnPlus = document.getElementById('btnPlus');
+
+    btnMinus.addEventListener('click', () => {
+        count++;
+        counterElement.innerText = count;
+    });
+
+    btnPlus.addEventListener('click', () => {
+        count--;
+        counterElement.innerText = count;
+    });
+</script>
+
+</body>
+</html>

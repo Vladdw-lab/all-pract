@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    #text {
+      transition: all 0.6s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+      opacity: 1;
+      transform: scale(1) translateY(0);
+      display: inline-block;
+    }
+    
+    .hidden {
+      opacity: 0 !important;
+      transform: scale(0) translateY(-20px) !important;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+
+<button id="toggleBtn">Показати/Сховати</button>
+<p id="text">Я текст</p>
+<p>Інший текст</p>
+
+<script>
+    const button = document.getElementById('toggleBtn');
+    const targetText = document.getElementById('text');
+
+    button.addEventListener('click', () => {
+        targetText.innerText = "Новий текст";
+        targetText.classList.toggle('hidden');
+    });
+</script>
+
+</body>
+</html>
